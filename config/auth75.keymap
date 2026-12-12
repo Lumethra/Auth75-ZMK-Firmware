@@ -28,12 +28,12 @@
         fn {
             display-name = "FN Layer";
             bindings = <
-                &trans      &led OFF    &led WHITE  &trans      &trans      &trans      &trans      &trans      &trans      &trans         &trans          &trans      &trans      &trans
-                &trans      &trans      &trans      &trans      &trans      &trans      &trans      &trans      &trans      &trans         &trans          &trans      &trans      &trans
-                &trans      &trans      &trans      &trans      &trans      &trans      &trans      &trans      &trans      &trans         &trans          &trans      &trans      &trans
-                &trans      &trans      &trans      &trans      &trans      &trans      &trans      &trans      &trans      &kp LC(LA(L))  &trans          &trans      &trans      &trans
-                &trans      &trans      &trans      &trans      &trans      &trans      &trans      &trans      &trans      &trans         &trans          &trans      &trans      &trans
-                &trans      &trans      &trans      &trans      &trans      &trans      &trans      &trans      &trans      &trans         &kp LC(LA(L))   &trans      &trans      &trans
+                &studio_unlock  &led OFF    &led WHITE  &trans      &trans      &trans      &trans      &trans      &trans      &trans         &trans          &trans      &trans      &trans
+                &trans          &trans      &trans      &trans      &trans      &trans      &trans      &trans      &trans      &trans         &trans          &trans      &trans      &trans
+                &trans          &trans      &trans      &trans      &trans      &trans      &trans      &trans      &trans      &trans         &trans          &trans      &trans      &trans
+                &trans          &trans      &trans      &trans      &trans      &trans      &trans      &trans      &trans      &kp LC(LA(L))  &trans          &trans      &trans      &trans
+                &trans          &trans      &trans      &trans      &trans      &trans      &trans      &trans      &trans      &trans         &trans          &trans      &trans      &trans
+                &trans          &trans      &trans      &trans      &trans      &trans      &trans      &trans      &trans      &trans         &kp LC(LA(L))   &trans      &trans      &trans
             >;
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
         };

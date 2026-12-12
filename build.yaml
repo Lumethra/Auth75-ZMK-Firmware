@@ -21,5 +21,6 @@
 include:
   - board: rpi_pico2/rp2350a/m33
     shield: auth75
-    snippet: zmk-usb-logging
+    snippet: studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_STUDIO=y
     artifact-name: auth75-rpi_pico2-zmk
